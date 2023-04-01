@@ -1,7 +1,8 @@
-This ROM is intended to be a fully self-contained ROM for playing the [Kaizo IronMon challenge](http://ironmon.gg/). Below is the full list of changes made by the patch.
+This ROM is intended to be a fully self-contained ROM for playing the [Kaizo IronMon challenge](http://ironmon.gg/). This means that there is no need to create new randomized ROMs for each attempt. Below is the full list of changes made by the patch.
 
 * **Rule enforcement**
-  * Full randomization
+  * Instead of whiting out on loss, save data is deleted, and the game is reset.
+  * Full randomization (per save game)
     * Random Starter
       * Cannot be an illegal mon
     * Random Stats
@@ -12,20 +13,27 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
       * HMs removed from move pool
     * Random Items
     * Random TMs
+      * TM compatibility is random
     * Random Evolutions
     * Random Trainer Pokemon
+      * Fully evolved if 30+.
+      * Rival maintains same starter (and evolution).
   * Illegal moves on starter are splash
   * Illegal items and non-Gym TMs are stardust
+  * All Pokémon have Fluctuating Growth Rate
   * Wild Pokemon levels increased by 50%.
   * Trainer Pokemon levels increased by 50%.
+  * Shops only sell balls and repels.
   * Boss trainers have +3 Pokemon (including rival)
   * Cannot leave gyms/dojo after started until leader is defeated.
     * Step up to sign to warp to other side. 
     * Leader cannot be fought without fighting all trainers.
     * Leader warps player back to entrance after fight.
     * See Known Issues
-  * Shops only sell balls and repels.
   * Healing items can only be used in battle.
+  * No Pokecenter-like healing in Dungeons
+  * Disabled VS Seeker.
+  * Bill will no longer prompt to go to islands before Elite 4 is fought.
 
 * **Quality of Life**
   * Settings default to fast text, set battle, and battle animations off.
