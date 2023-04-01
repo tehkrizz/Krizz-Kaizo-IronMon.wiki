@@ -90,3 +90,5 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
   * In Surge's gym, talk to a NPC again for the lasers to be disabled.
 
 **CREDITS**
+* The [Universal Pokemon Randomizer](https://github.com/Ajarmar/universal-pokemon-randomizer-zx) was referenced for BST randomizing method.
+* The [Pokemon Emerald Decomp Tutorials](https://github.com/pret/pokeemerald/wiki/Tutorials) were used as a reference for several QoL changes that I ported into FireRed.
