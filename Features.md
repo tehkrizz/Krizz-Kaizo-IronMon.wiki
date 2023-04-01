@@ -77,9 +77,9 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
   * Prompts re-use for repels
 
 * **Extensions**
-  * Default Choices Maker
+  * [Default Choices Maker](https://github.com/tehkrizz/IronMon-Tracker-Extension-DefaultChoices/releases/latest)
     * Default player name, gender, and rival name without additional patches. 
-  * Krizz’s Kaizo Tracker Helper
+  * [Krizz’s Kaizo Tracker Helper](https://github.com/tehkrizz/Krizz-Kaizo-IronMon/releases/latest)
     * Fixes ability tracking
     * Allows favorites system for starting mon
 
