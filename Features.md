@@ -92,3 +92,4 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
 **CREDITS**
 * The [Universal Pokemon Randomizer](https://github.com/Ajarmar/universal-pokemon-randomizer-zx) was referenced for BST randomizing method.
 * The [Pokemon Emerald Decomp Tutorials](https://github.com/pret/pokeemerald/wiki/Tutorials) were used as a reference for several QoL changes that I ported into FireRed.
+* The PRET and IronMon Discords for both having developers willing to help when needed.
