@@ -7,6 +7,8 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
       * Cannot be an illegal mon
     * Random Stats
     * Random Abilities
+      * Wonder Guard limited to Shedinja
+      * No trapping abilities
     * Random Natures
     * Random Moves
       * HMs removed from move pool
