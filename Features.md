@@ -7,7 +7,6 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
       * Cannot be an illegal mon
     * Random Stats
     * Random Abilities
-      * If starter has BST of 400 or more, no Huge Power/Pure Power.
     * Random Natures
     * Random Moves
       * HMs removed from move pool
