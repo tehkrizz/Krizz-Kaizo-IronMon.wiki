@@ -86,7 +86,7 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
 * **Known Issues**
   * Double battles show a clone of the player's mon. They function as if they are a fainted pokemon, though they will technically be hit by AoE moves. This does not hurt the player's mon twice, or have any other impact on the battle.
   * In the Dojo, talk to Master again to leave.
-  * In Surge's gym, talk to a NPC again for the lasers to be disabled.
+  * In Surge's gym, talk to a NPC again for the lasers to be disabled after defeating all 3.
 
 **CREDITS**
 * The [Universal Pokemon Randomizer](https://github.com/Ajarmar/universal-pokemon-randomizer-zx) was referenced for BST randomizing method.
