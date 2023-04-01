@@ -19,6 +19,7 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
       * Rival maintains same starter (and evolution).
   * Illegal moves on starter are splash
   * Illegal items and non-Gym TMs are stardust
+    * This also prevents inventory from filling up with junk.
   * All Pokémon have Fluctuating Growth Rate
   * Wild Pokemon levels increased by 50%.
   * Trainer Pokemon levels increased by 50%.
