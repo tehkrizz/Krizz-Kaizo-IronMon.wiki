@@ -73,6 +73,7 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
   * HM moves can be used without knowing the move
     * No Pokemon is compatible with HMs
   * Double battles can be fought with one Pokemon
+    * Do not enter a double battle with two mons. You will probably die.
     * See known issues
   * Disabled 'Previously' quest log on load
   * Prompts re-use for repels
@@ -85,7 +86,7 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
     * Allows favorites system for starting mon
 
 * **Known Issues**
-  * Double battles show a clone of the player's mon. They function as if they are a fainted pokemon, though they will technically be hit by AoE moves. This does not hurt the player's mon twice, or have any other impact on the battle.
+  * Double battles show a clone of the player's mon. They function as if they are a fainted pokemon, though they will technically be hit by AoE moves. This does not hurt the player's mon twice, or have any other impact on the battle. Do not enter a double battle with two mons. You will probably die.
   * In the Dojo, talk to Master again to leave.
   * In Surge's gym, talk to a NPC again for the lasers to be disabled after defeating all 3.
 
