@@ -19,18 +19,18 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
     * Random Trainer Pokemon
       * Fully evolved if 30+.
       * Rival maintains same starter (and evolution).
-  * Illegal moves on starter are splash
+  * Illegal moves on starter are removed after rival fight
   * Illegal items and non-Gym TMs are stardust
     * This also prevents inventory from filling up with junk.
-  * All Pokémon have Fluctuating Growth Rate
+  * All Pokémon have Fluctuating Growth Rate, except legendaries
   * Wild Pokemon levels increased by 50%.
   * Trainer Pokemon levels increased by 50%.
   * Shops only sell balls and repels.
-  * Boss trainers have +3 Pokemon (including rival)
+  * Boss trainers have +3 Pokemon
   * Cannot leave gyms/dojo after started until leader is defeated.
     * Step up to sign to warp to other side. 
     * Leader cannot be fought without fighting all trainers.
-    * Leader warps player back to entrance after fight.
+    * Can exit after leader fight.
     * See Known Issues
   * Healing items can only be used in battle.
   * No Pokecenter-like healing in Dungeons
@@ -50,11 +50,7 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
   * Start with running shoes and run indoors
   * Potion NPC has shorter dialogue
   * "Package Skip"
-    * Head left at the end of route 1 to receive package and warp back to entrance.
-  * Improved early pivot routes
-    * Minimum level is 5
-    * Odds of each Pokemon are as even as possible without changing the number of Pokemon.
-    * Levels 5-8 have the same odds.
+    * Head left at the end of route 1 to receive package.
   * Helper Nurses that will heal you around the world, but only if you aren't poisoned (until you have Fly).
     * Viridian Forest
     * Route 3
