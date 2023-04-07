@@ -29,6 +29,8 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
   * Boss trainers have +3 Pokemon
   * Cannot leave gyms/dojo after started until leader is defeated.
     * Step up to sign to warp to other side. 
+    * Read sign to exit if a trainer has not been fought 
+      * Or the leader is defeated, though the sign should disappear for all except Dojo.
     * Leader cannot be fought without fighting all trainers.
     * Can exit after leader fight.
     * See Known Issues
@@ -85,7 +87,6 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
 
 * **Known Issues**
   * Double battles show a clone of the player's mon. They function as if they are a fainted pokemon, though they will technically be hit by AoE moves. This does not hurt the player's mon twice, or have any other impact on the battle. Do not enter a double battle with two mons. You will probably die.
-  * In the Dojo, talk to Master again to leave.
   * In Surge's gym, talk to a NPC again for the lasers to be disabled after defeating all 3.
 
 **CREDITS**
