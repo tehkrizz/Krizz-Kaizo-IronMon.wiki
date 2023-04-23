@@ -12,6 +12,7 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
     * Random Natures
     * Random Moves
       * HMs removed from move pool
+      * Starters will have at least one damaging move
     * Random Items
     * Random TMs
       * TM compatibility is random
@@ -66,10 +67,13 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
     * Route 16
     * Route 17
     * Route 19
+  * "Trainers defeated" signs that display "# out of # trainers defeated" on most routes and dungeons.
+    * If a route has a Helper Nurse, the sign will be next to her. (specific locations will be added in another wiki entry)
   * Faster PokeCenter nurses
   * Running shoes NPC reduced dialogue
   * Mart NPC outside Mt.Moon to buy repels
   * Hidden items are pre-spawned and only spawn once.
+    * Mt.Moon uses default mechanics
   * HM moves can be used without knowing the move
     * No Pokemon is compatible with HMs
   * Double battles can be fought with one Pokemon
@@ -77,6 +81,9 @@ This ROM is intended to be a fully self-contained ROM for playing the [Kaizo Iro
     * See known issues
   * Disabled 'Previously' quest log on load
   * Prompts re-use for repels
+  * Cut trees stay cut
+    * Islands are not included
+  * Pressing B in a wild battle will move the cursor to run
 
 * **Extensions**
   * [Default Choices Maker](https://github.com/tehkrizz/IronMon-Tracker-Extension-DefaultChoices/releases/latest)
